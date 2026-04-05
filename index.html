@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condiciones</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="bloque1">
+        <p>Bienvenido a la tienda de stikers de Danmei</p>
+        <img id="img-2" src="./assets/img/img2.jpg" alt="img2">
+    </div>
+
+    <aside>
+        <div class="stikeres-contenedor"> <!--contenedor de stikeres-->
+            <div class="overlay">
+    
+                <div class="titulo">
+                    <h1>Puedes comprar hasta 10 stickers</h1>
+                </div>
+    
+                <div class="stikeres">
+                    <div class="img-stiker">
+                        <img src="./assets/img/img3.png" alt="img3">
+                        <h2>Tian Guan Ci Fu</h2>
+                        <input type="number" min="0" max="9" class="img-input">
+                    </div>
+                    
+                    <div class="img-stiker">
+                        <img src="./assets/img/img4.png" alt="img4">
+                        <h2>Mo Dao Zu Shi</h2>
+                        <input type="number" min="0" max="9" class="img-input">
+                    </div>
+                    
+                    <div class="img-stiker">
+                        <img src="./assets/img/img5.png" alt="img5">
+                        <h2>Ren Zha Fanpai Zijiu Xitong</h2>
+                        <input type="number" min="0" max="9" class="img-input">
+                    </div>
+                    
+                    <div class="img-stiker">
+                        <img src="./assets/img/img6.png" alt="img6">
+                        <h2>Yang Shu Mei Ying</h2>
+                        <input type="number" min="0" max="9" class="img-input">
+                    </div>
+                </div>
+
+                <div id="btn-shop">
+                    <button type="button" onclick="comprarStikers()">Comprar</button>
+                </div>
+
+            </div>
+            
+            <div class="script1">
+                <script src="./assets/js/script-1.js"></script>
+                <p id="secret-result"></p>
+                
+                <div class="cardDesk">
+                    <p>Ingresa el Password</p>
+                    <div class="bloque">
+                        <input type="number" min="0" max="9" class="cardDesk-input">
+                        <input type="number" min="0" max="9" class="cardDesk-input">
+                        <input type="number" min="0" max="9" class="cardDesk-input">
+                        <button class="btn-ingresar" onclick="verificarPassword()">Ingresar</button>
+                        <p id="secret-result2"></p> <!---los id de Java Script son globales-->
+                    </div>    
+                </div>
+            </div>
+        </div>
+    </aside>
+
+</body>
+</html>
